@@ -1,9 +1,7 @@
 # Bayesian regression of circRNA circularization yield
 
 Bayesian linear regression of circular RNA (circRNA) circularization yield on
-four reaction factors, fitted with a Gibbs sampler. This is the
-experimental-data analysis of an ISYE 6420 course project, extracted as a
-standalone, reproducible script.
+four reaction factors, fitted with a Gibbs sampler. 
 
 ## Question
 
